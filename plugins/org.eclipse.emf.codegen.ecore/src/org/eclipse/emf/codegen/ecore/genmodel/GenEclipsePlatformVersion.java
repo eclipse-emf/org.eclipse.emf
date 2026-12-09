@@ -513,7 +513,19 @@ public enum GenEclipsePlatformVersion implements Enumerator
    * @generated
    * @ordered
    */
-  ECLIPSE_2026_12(40, "Eclipse_2026_12", "2026-12");
+  ECLIPSE_2026_12(40, "Eclipse_2026_12", "2026-12"),
+  /**
+   * The '<em><b>Eclipse 2027 03</b></em>' literal object.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * <!-- begin-model-doc -->
+   * @since 2.49
+   * <!-- end-model-doc -->
+   * @see #ECLIPSE_2027_03_VALUE
+   * @generated
+   * @ordered
+   */
+  ECLIPSE_2027_03(41, "Eclipse_2027_03", "2027-03");
 
   /**
    * The '<em><b>Juno</b></em>' literal value.
@@ -1069,6 +1081,20 @@ public enum GenEclipsePlatformVersion implements Enumerator
   public static final int ECLIPSE_2026_12_VALUE = 40;
 
   /**
+   * The '<em><b>Eclipse 2027 03</b></em>' literal value.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * <!-- begin-model-doc -->
+   * @since 2.49
+   * <!-- end-model-doc -->
+   * @see #ECLIPSE_2027_03
+   * @model name="Eclipse_2027_03" literal="2027-03"
+   * @generated
+   * @ordered
+   */
+  public static final int ECLIPSE_2027_03_VALUE = 41;
+
+  /**
    * An array of all the '<em><b>Gen Eclipse Platform Version</b></em>' enumerators.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
@@ -1118,6 +1144,7 @@ public enum GenEclipsePlatformVersion implements Enumerator
       ECLIPSE_2026_06,
       ECLIPSE_2026_09,
       ECLIPSE_2026_12,
+      ECLIPSE_2027_03,
     };
 
   /**
@@ -1223,6 +1250,7 @@ public enum GenEclipsePlatformVersion implements Enumerator
       case ECLIPSE_2026_06_VALUE: return ECLIPSE_2026_06;
       case ECLIPSE_2026_09_VALUE: return ECLIPSE_2026_09;
       case ECLIPSE_2026_12_VALUE: return ECLIPSE_2026_12;
+      case ECLIPSE_2027_03_VALUE: return ECLIPSE_2027_03;
     }
     return null;
   }

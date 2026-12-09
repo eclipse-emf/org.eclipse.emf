@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <release>
-	<feature name="org.eclipse.emf.examples" version="2.29.0">
+	<feature name="org.eclipse.emf.examples" version="2.30.0">
 		<feature name="org.eclipse.emf.license" version="2.12.0" license="true"/>
-		<plugin name="org.eclipse.emf.examples" version="2.10.0"/>
+		<plugin name="org.eclipse.emf.examples" version="2.11.0"/>
 		<plugin name="org.eclipse.emf.java" version="2.12.0"/>
 		<plugin name="org.eclipse.emf.java.edit" version="2.11.0"/>
 		<plugin name="org.eclipse.emf.java.editor" version="2.13.0"/>
@@ -19,7 +19,7 @@
 	</feature>
 	<feature name="org.eclipse.emf.license" version="2.12.0"/>
 	<plugin name="org.eclipse.emf.activities" version="2.9.0"/>
-	<plugin name="org.eclipse.emf.examples" version="2.10.0"/>
+	<plugin name="org.eclipse.emf.examples" version="2.11.0"/>
 	<plugin name="org.eclipse.emf.examples.databinding.project.core" version="1.6.0"/>
 	<plugin name="org.eclipse.emf.examples.databinding.project.core.model" version="1.6.0"/>
 	<plugin name="org.eclipse.emf.examples.databinding.project.ui.rcp" version="1.15.0"/>

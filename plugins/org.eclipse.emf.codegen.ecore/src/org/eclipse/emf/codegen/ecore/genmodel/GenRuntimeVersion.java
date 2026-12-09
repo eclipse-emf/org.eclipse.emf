@@ -582,7 +582,19 @@ public enum GenRuntimeVersion implements Enumerator
    * @generated
    * @ordered
    */
-  EMF248(46, "EMF248", "2.48");
+  EMF248(46, "EMF248", "2.48"),
+  /**
+   * The '<em><b>EMF249</b></em>' literal object.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * <!-- begin-model-doc -->
+   * @since 2.49
+   * <!-- end-model-doc -->
+   * @see #EMF249_VALUE
+   * @generated
+   * @ordered
+   */
+  EMF249(47, "EMF249", "2.49");
 
   /**
    * The '<em><b>EMF22</b></em>' literal value.
@@ -1221,6 +1233,20 @@ public enum GenRuntimeVersion implements Enumerator
   public static final int EMF248_VALUE = 46;
 
   /**
+   * The '<em><b>EMF249</b></em>' literal value.
+   * <!-- begin-user-doc -->
+   * <!-- end-user-doc -->
+   * <!-- begin-model-doc -->
+   * @since 2.49
+   * <!-- end-model-doc -->
+   * @see #EMF249
+   * @model literal="2.49"
+   * @generated
+   * @ordered
+   */
+  public static final int EMF249_VALUE = 47;
+
+  /**
    * An array of all the '<em><b>Gen Runtime Version</b></em>' enumerators.
    * <!-- begin-user-doc -->
    * <!-- end-user-doc -->
@@ -1276,6 +1302,7 @@ public enum GenRuntimeVersion implements Enumerator
       EMF246,
       EMF247,
       EMF248,
+      EMF249,
     };
 
   /**
@@ -1387,6 +1414,7 @@ public enum GenRuntimeVersion implements Enumerator
       case EMF246_VALUE: return EMF246;
       case EMF247_VALUE: return EMF247;
       case EMF248_VALUE: return EMF248;
+      case EMF249_VALUE: return EMF249;
     }
     return null;
   }

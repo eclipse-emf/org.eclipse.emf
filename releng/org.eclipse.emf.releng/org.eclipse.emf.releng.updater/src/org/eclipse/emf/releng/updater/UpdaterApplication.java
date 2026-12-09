@@ -43,17 +43,17 @@ public class UpdaterApplication implements IApplication
   /**
    * Change this to the new version of the platform.
    */
-  private final String platformVersion = "4.42";
+  private final String platformVersion = "4.43";
 
   /**
    * Change this to the final release repository of the SDK for the current release.
    */
-  private final String sdkURL = "https://download.eclipse.org/eclipse/updates/4.40/R-4.40-202606010713";
+  private final String sdkURL = "https://download.eclipse.org/eclipse/updates/4.42/R-4.42-202611252300";
 
   /**
    * Change this to the new version of EMF for the new release cycle.
    */
-  private final String emfVersion = "2.48";
+  private final String emfVersion = "2.49";
 
   /**
    * Change this to the new version of the JDK that you want to add because it will be released or become a new beta during the release cycle.

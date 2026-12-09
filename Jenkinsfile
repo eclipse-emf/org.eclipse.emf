@@ -1,4 +1,5 @@
 def targetPlatformToJavaVersionMap = [
+  '2027-03' : '25',
   '2026-12' : '25',
   '2026-09' : '21',
   '2026-06' : '21',
@@ -37,6 +38,7 @@ def targetPlatformToJavaVersionMap = [
 ]
 
 def targetPlatformToTychoVersionMap = [
+  '2027-03' : '',
   '2026-12' : '',
   '2026-09' : '',
   '2026-06' : '',
