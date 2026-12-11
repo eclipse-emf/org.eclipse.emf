@@ -193,7 +193,7 @@ public class Diagnostician implements EValidator.SubstitutionLabelProvider, EVal
       {
         context.put(VALIDATE_RECURSIVELY, Boolean.FALSE);
         boolean result = true;
-        for (TreeIterator<? extends EObject> i = EcoreUtil.getAllContents(Collections.singleton(eObject)); i.hasNext();)
+        for (TreeIterator<? extends EObject> i = EcoreUtil.getAllContents(Collections.singleton(eObject), true); i.hasNext();)
         {
           EObject child = i.next();
           boolean circular = context.get(EObjectValidator.ROOT_OBJECT) == child;
