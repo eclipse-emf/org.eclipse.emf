@@ -111,23 +111,41 @@ public class XcoreEcoreBuilder
 
   protected final List<DeferredInitializer> deferredInitializers = new ArrayList<DeferredInitializer>();
 
+  /**
+   * @since 1.40
+   */
+  protected final List<DeferredInitializer> delayedDeferredInitializers = new ArrayList<DeferredInitializer>();
+
   protected XcoreInterpreter interpreter;
 
   protected ClassLoader classLoader;
 
   public void link()
   {
-    for (DeferredInitializer deferredInitializer : deferredInitializers)
+    link(deferredInitializers);
+  }
+
+  /**
+   * @since 1.40
+   */
+  public void delayedLink()
+  {
+    link(delayedDeferredInitializers);
+  }
+
+  private void link(List<DeferredInitializer> initializers)
+  {
+    for (DeferredInitializer deferredInitializer : initializers)
     {
       deferredInitializer.setNeedsInitialization(true);
     }
 
-    for (DeferredInitializer deferredInitializer : deferredInitializers)
+    for (DeferredInitializer deferredInitializer : initializers)
     {
       deferredInitializer.initialize();
     }
 
-    deferredInitializers.clear();
+    initializers.clear();
   }
 
   public static void setQualifiedPackageName(EPackage ePackage, String name)
@@ -601,7 +619,7 @@ public class XcoreEcoreBuilder
       eReference.setResolveProxies(false);
     }
     handleEStructuralFeature(eReference, xReference);
-    deferredInitializers.add(eReference);
+    delayedDeferredInitializers.add(eReference);
     return eReference;
   }
 

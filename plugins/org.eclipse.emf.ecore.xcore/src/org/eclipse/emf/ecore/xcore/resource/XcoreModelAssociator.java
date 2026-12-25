@@ -106,6 +106,14 @@ public class XcoreModelAssociator implements IJvmModelAssociations, ILogicalCont
           }
         });
         genModelBuilder.initializeUsedGenPackages(genModel);
+        cache.execWithoutCacheClear(resource, new IUnitOfWork.Void<Resource>()
+        {
+          @Override
+          public void process(Resource state) throws Exception
+          {
+            xcoreEcoreBuilder.delayedLink();
+          }
+        });
 
         for (Runnable runnable : runnables)
         {
