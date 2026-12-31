@@ -1166,7 +1166,13 @@ public class XMLHelperImpl implements XMLHelper
         {
           if (object == value)
           {
-            list.add(value);
+            // The object may already be in a unique list because its other end of a bidirectional reference has been processed first.
+            // In that case it's before the values that precede it in the document, so move it to the end.
+            //
+            if (!list.add(value))
+            {
+              list.move(list.size() - 1, value);
+            }
           }
           else
           {

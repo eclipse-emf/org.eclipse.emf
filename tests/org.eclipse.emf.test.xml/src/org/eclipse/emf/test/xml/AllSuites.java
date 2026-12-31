@@ -23,6 +23,7 @@ import org.eclipse.emf.test.xml.xmi.NamespaceTest;
 import org.eclipse.emf.test.xml.xmi.NullNamespaceTest;
 import org.eclipse.emf.test.xml.xmi.OrderTest;
 import org.eclipse.emf.test.xml.xmi.QNameTest;
+import org.eclipse.emf.test.xml.xmi.SelfReferenceOrderTest;
 import org.eclipse.emf.test.xml.xmi.URIHandlerTest;
 import org.eclipse.emf.test.xml.xmi.UnloadXMIResourceTest;
 import org.eclipse.emf.test.xml.xmi.XMIExtendedMetadataTest;
@@ -58,6 +59,7 @@ import org.junit.runners.Suite;
     NullNamespaceTest.class,
     OrderTest.class,
     QNameTest.class,
+    SelfReferenceOrderTest.class,
     UnloadXMIResourceTest.class,
     URIHandlerTest.class,
     XMIExtendedMetadataTest.class,
