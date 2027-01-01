@@ -1177,7 +1177,7 @@ public class XMLHelperImpl implements XMLHelper
         {
           list.clear();
         }
-        else if (checkForDuplicates || object == value)
+        else if ((checkForDuplicates || object == value) && !isDuplicateAllowed(feature))
         {
           int index = list.basicIndexOf(value);
           if (index == -1)
@@ -1207,6 +1207,16 @@ public class XMLHelperImpl implements XMLHelper
     }
   }
 
+  /**
+   * Returns whether the feature can hold the same object more than once.
+   * In that case, an object that's already in the list is another occurrence,
+   * not one that was added because the other end of a bidirectional reference has been processed first.
+   */
+  private static boolean isDuplicateAllowed(EStructuralFeature feature)
+  {
+    return !feature.isUnique() && feature instanceof EReference && ((EReference)feature).getEOpposite() == null;
+  }
+
   public List<XMIException> setManyReference(ManyReference reference, String location)
   {
     EStructuralFeature feature = reference.getFeature();
@@ -1227,7 +1237,7 @@ public class XMLHelperImpl implements XMLHelper
           int position = positions[i];
           try
           {
-            if (checkForDuplicates || object == value)
+            if ((checkForDuplicates || object == value) && !isDuplicateAllowed(feature))
             {
               int index = list.basicIndexOf(value);
               if (index == -1)

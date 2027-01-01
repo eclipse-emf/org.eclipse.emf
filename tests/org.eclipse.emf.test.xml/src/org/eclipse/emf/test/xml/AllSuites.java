@@ -20,6 +20,7 @@ import org.eclipse.emf.test.xml.xmi.LaxFeatureNamespaceMatchingTest;
 import org.eclipse.emf.test.xml.xmi.LineWidthTest;
 import org.eclipse.emf.test.xml.xmi.MultipleDocumentRootTest;
 import org.eclipse.emf.test.xml.xmi.NamespaceTest;
+import org.eclipse.emf.test.xml.xmi.NonUniqueReferenceTest;
 import org.eclipse.emf.test.xml.xmi.NullNamespaceTest;
 import org.eclipse.emf.test.xml.xmi.OrderTest;
 import org.eclipse.emf.test.xml.xmi.QNameTest;
@@ -55,6 +56,7 @@ import org.junit.runners.Suite;
     LineWidthTest.class,
     MultipleDocumentRootTest.class,
     NamespaceTest.class,
+    NonUniqueReferenceTest.class,
     NullNamespaceTest.class,
     OrderTest.class,
     QNameTest.class,
